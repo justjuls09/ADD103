@@ -1,0 +1,97 @@
+<svg width="1440" height="2200" viewBox="0 0 1440 2200" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .section { fill:#ffffff; stroke:#000000; stroke-width:2; }
+    .card { fill:#ffffff; stroke:#000000; stroke-width:2; }
+    .title { font-family:Arial,sans-serif; font-size:28px; font-weight:bold; }
+    .subtitle { font-family:Arial,sans-serif; font-size:22px; font-weight:bold; }
+    .text { font-family:Arial,sans-serif; font-size:18px; }
+    .small { font-family:Arial,sans-serif; font-size:16px; }
+    .center { text-anchor:middle; }
+  </style>
+
+  <!-- PAGE TITLE -->
+  <text x="720" y="40" class="title center">TECHIE TINA SOLUTIONS - HOMEPAGE WIREFRAME</text>
+
+  <!-- HEADER -->
+  <rect x="40" y="70" width="1360" height="100" class="section"/>
+  <text x="70" y="125" class="subtitle">LOGO / TECHIE TINA SOLUTIONS</text>
+  <text x="900" y="125" class="text">HOME | ABOUT | SERVICES | PORTFOLIO | CONTACT</text>
+
+  <!-- HERO -->
+  <rect x="60" y="210" width="1320" height="300" class="section"/>
+  <text x="720" y="280" class="subtitle center">HERO SECTION</text>
+  <text x="720" y="340" class="text center">Technology Solutions Made Simple</text>
+
+  <rect x="560" y="390" width="130" height="45" class="card"/>
+  <text x="625" y="418" class="small center">LEARN MORE</text>
+
+  <rect x="750" y="390" width="130" height="45" class="card"/>
+  <text x="815" y="418" class="small center">CONTACT US</text>
+
+  <!-- SERVICES -->
+  <text x="720" y="575" class="subtitle center">FEATURED SERVICES</text>
+
+  <rect x="80" y="610" width="390" height="220" class="card"/>
+  <text x="275" y="660" class="subtitle center">WEBSITE DESIGN</text>
+  <text x="275" y="710" class="small center">Custom Websites</text>
+  <text x="275" y="740" class="small center">Responsive Layouts</text>
+  <text x="275" y="770" class="small center">Business Branding</text>
+
+  <rect x="525" y="610" width="390" height="220" class="card"/>
+  <text x="720" y="660" class="subtitle center">TECH SUPPORT</text>
+  <text x="720" y="710" class="small center">Computer Repair</text>
+  <text x="720" y="740" class="small center">Networking Help</text>
+  <text x="720" y="770" class="small center">Remote Support</text>
+
+  <rect x="970" y="610" width="390" height="220" class="card"/>
+  <text x="1165" y="660" class="subtitle center">IT CONSULTING</text>
+  <text x="1165" y="710" class="small center">Business Solutions</text>
+  <text x="1165" y="740" class="small center">Technology Planning</text>
+  <text x="1165" y="770" class="small center">Training Services</text>
+
+  <!-- ABOUT -->
+  <rect x="60" y="900" width="1320" height="220" class="section"/>
+  <text x="720" y="955" class="subtitle center">ABOUT TECHIE TINA</text>
+  <text x="720" y="1010" class="small center">
+    Company introduction, mission, experience, and services overview.
+  </text>
+  <rect x="645" y="1045" width="150" height="45" class="card"/>
+  <text x="720" y="1073" class="small center">READ MORE</text>
+
+  <!-- PORTFOLIO -->
+  <text x="720" y="1185" class="subtitle center">RECENT PROJECTS</text>
+
+  <rect x="100" y="1220" width="350" height="220" class="card"/>
+  <text x="275" y="1325" class="subtitle center">PROJECT 1</text>
+  <text x="275" y="1360" class="small center">Project Screenshot</text>
+
+  <rect x="545" y="1220" width="350" height="220" class="card"/>
+  <text x="720" y="1325" class="subtitle center">PROJECT 2</text>
+  <text x="720" y="1360" class="small center">Project Screenshot</text>
+
+  <rect x="990" y="1220" width="350" height="220" class="card"/>
+  <text x="1165" y="1325" class="subtitle center">PROJECT 3</text>
+  <text x="1165" y="1360" class="small center">Project Screenshot</text>
+
+  <!-- TESTIMONIALS -->
+  <rect x="60" y="1510" width="1320" height="200" class="section"/>
+  <text x="720" y="1570" class="subtitle center">CLIENT TESTIMONIALS</text>
+  <text x="720" y="1620" class="small center">"Great service and support!"</text>
+  <text x="720" y="1650" class="small center">"Very knowledgeable and responsive!"</text>
+
+  <!-- RESOURCES -->
+  <rect x="60" y="1760" width="1320" height="180" class="section"/>
+  <text x="720" y="1820" class="subtitle center">LATEST TECH TIPS</text>
+  <text x="720" y="1860" class="small center">Article Preview #1 | Article Preview #2 | Article Preview #3</text>
+
+  <!-- CTA -->
+  <rect x="60" y="1990" width="1320" height="120" class="section"/>
+  <text x="720" y="2040" class="subtitle center">READY TO GET STARTED?</text>
+  <text x="720" y="2075" class="small center">Need help with your technology project?</text>
+
+  <!-- FOOTER -->
+  <rect x="40" y="2140" width="1360" height="50" class="section"/>
+  <text x="720" y="2172" class="small center">
+    FOOTER | CONTACT INFORMATION | SOCIAL LINKS | COPYRIGHT
+  </text>
+</svg>
