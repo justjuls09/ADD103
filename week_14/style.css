@@ -1,0 +1,16 @@
+body {
+    transition: 0.3s;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+footer {
+    margin-top: 50px;
+}
+
+img {
+    max-width: 100%;
+}
